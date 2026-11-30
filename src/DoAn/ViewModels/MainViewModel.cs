@@ -26,8 +26,8 @@ namespace DoAn.ViewModels
             set => SetProperty(ref _moTaManHinh, value);
         }
 
-        public string TenNguoiDung => AuthService.CurrentUser?.HoTen ?? "Chủ Trọ Quản Lý";
-        public string TenNhaTro => AuthService.CurrentUser?.TenNhaTro ?? "Nhà Trọ An Cư";
+        public string TenNguoiDung => AuthService.CurrentUser?.HoTen ?? "Phan Đình Quý";
+        public string TenNhaTro => AuthService.CurrentUser?.TenNhaTro ?? "Nhà Trọ Bình An";
         public string NgayHienTai => $"📅 Hôm nay, {DateTime.Now:dd/MM/yyyy}";
 
         public MainViewModel()

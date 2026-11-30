@@ -62,9 +62,9 @@ namespace DoAn.Data
                 {
                     TenDangNhap = "admin",
                     MatKhauHash = "123456", // Sẽ nâng cấp băm SHA256 ở bước Đăng nhập
-                    HoTen = "Chủ Trọ Quản Lý",
+                    HoTen = "Phan Đình Quý",
                     SoDienThoai = "0909123456",
-                    TenNhaTro = "Nhà Trọ 8386 Bình Định",
+                    TenNhaTro = "Nhà Trọ Bình An",
                     DiaChiNhaTro = "Quận Bình Thạnh, TP. Hồ Chí Minh",
                     DonGiaDienMacDinh = 3500,
                     DonGiaNuocMacDinh = 20000

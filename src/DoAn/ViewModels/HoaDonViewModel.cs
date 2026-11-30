@@ -370,10 +370,10 @@ namespace DoAn.ViewModels
             static SolidColorBrush Mau(string hex) => (SolidColorBrush)new BrushConverter().ConvertFromString(hex)!;
 
             var hd = HoaDonDangChon;
-            string tenNhaTro = AuthService.CurrentUser?.TenNhaTro ?? "Nhà Trọ 8386 Bình Định";
+            string tenNhaTro = AuthService.CurrentUser?.TenNhaTro ?? "Nhà Trọ Bình An";
             string diaChi = AuthService.CurrentUser?.DiaChiNhaTro ?? "TP. Thủ Đức, TP. Hồ Chí Minh";
             string sdtChuTro = AuthService.CurrentUser?.SoDienThoai ?? "0909 123 456";
-            string tenChuTro = AuthService.CurrentUser?.HoTen ?? "Chủ Trọ Quản Lý";
+            string tenChuTro = AuthService.CurrentUser?.HoTen ?? "Phan Đình Quý";
 
             // Truy xuất chỉ số điện nước trong kỳ để in chi tiết số cũ - mới lên phiếu
             var chiSo = _db.ChiSoDienNuocs.AsNoTracking()

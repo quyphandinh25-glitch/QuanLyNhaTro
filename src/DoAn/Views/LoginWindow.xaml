@@ -1,7 +1,7 @@
 ﻿<Window x:Class="DoAn.Views.LoginWindow"
         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-        Title="Đăng nhập hệ thống — Nhà Trọ 8386 Bình Định"
+        Title="Đăng nhập hệ thống — Nhà Trọ Bình An"
         Height="520" Width="860"
         WindowStartupLocation="CenterScreen"
         ResizeMode="NoResize"
@@ -61,8 +61,8 @@
                               Fill="White" Stretch="Uniform" Width="30" Height="30"/>
                     </Border>
 
-                    <TextBlock Text="NHÀ TRỌ 8386" Foreground="White" FontSize="26" FontWeight="Bold" Margin="0,0,0,2"/>
-                    <TextBlock Text="BÌNH ĐỊNH" Foreground="#93C5FD" FontSize="19" FontWeight="SemiBold" Margin="0,0,0,14"/>
+                    <TextBlock Text="NHÀ TRỌ BÌNH AN" Foreground="White" FontSize="26" FontWeight="Bold" Margin="0,0,0,2"/>
+                    <TextBlock Text="HỆ THỐNG QUẢN LÝ" Foreground="#93C5FD" FontSize="19" FontWeight="SemiBold" Margin="0,0,0,14"/>
 
                     <TextBlock Text="Nền tảng quản trị vận hành và tài chính toàn diện."
                                Foreground="#E2E8F0" FontSize="13.5" TextWrapping="Wrap" LineHeight="21" Opacity="0.92" Margin="0,0,0,22"/>
@@ -195,7 +195,7 @@
                 </Button>
 
                 <!-- Chân trang nhỏ -->
-                <TextBlock Text="© 2026 Nhà Trọ 8386 Bình Định • Phiên bản 1.0"
+                <TextBlock Text="© 2026 Nhà Trọ Bình An • Phiên bản 1.0"
                            HorizontalAlignment="Center" Foreground="#94A3B8"
                            FontSize="11.5" Margin="0,28,0,0"/>
             </StackPanel>
