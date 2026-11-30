@@ -1,13 +1,13 @@
 <div align="center">
 
-# 🏛️ NHÀ TRỌ 8386 BÌNH ĐỊNH
+# 🏛️ NHÀ TRỌ BÌNH AN
 ### Giải Pháp Quản Trị Lưu Trú, Vận Hành Phòng Trọ & Tự Động Hóa Tài Chính
 
 [![.NET 10.0](https://img.shields.io/badge/.NET%2010.0-WPF%20Desktop-512BD4?style=flat-square&logo=dotnet)](https://dotnet.microsoft.com/)
-[![Architecture](https://img.shields.io/badge/Pattern-MVVM%20Toolkit-059669?style=flat-square)](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/mvvm/)
+[![Architecture](https://img.shields.io/badge/Pattern-MVVM%20Toolkit%208.4-059669?style=flat-square)](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/mvvm/)
 [![ORM](https://img.shields.io/badge/EF%20Core%2010-Code%20First-D97706?style=flat-square)](https://learn.microsoft.com/en-us/ef/core/)
 [![Database](https://img.shields.io/badge/SQLite-Embedded%20DB-DC2626?style=flat-square&logo=sqlite)](https://www.sqlite.org/)
-[![UI/UX](https://img.shields.io/badge/UI%20Animation-CubicEase%20%26%203D%20Shadow-2563EB?style=flat-square)](#)
+[![UI/UX](https://img.shields.io/badge/UI%20Animation-CubicEase%20%26%20Status%20Badges-2563EB?style=flat-square)](#)
 
 <p align="center">
   <b><a href="#diem-nhan">Điểm nhấn</a></b> •
@@ -25,19 +25,19 @@
 <a id="diem-nhan"></a>
 ## 🌟 1. Tổng Quan & Điểm Nhấn Công Nghệ
 
-**Nhà Trọ 8386 Bình Định** là phần mềm Desktop chuyên dụng giúp chủ nhà trọ số hóa toàn diện quy trình quản lý từ khâu đón khách, ký hợp đồng, ghi chỉ số điện nước đến phát hành hóa đơn và thống kê lợi nhuận. Thay vì sử dụng các bảng biểu truyền thống khô khan, hệ thống tập trung vào trải nghiệm tương tác thị giác và tự động hóa số liệu:
+**Nhà Trọ Bình An** là phần mềm Desktop chuyên dụng giúp chủ nhà trọ số hóa toàn diện quy trình quản lý từ khâu đón khách, ký hợp đồng, chốt chỉ số điện nước đến phát hành hóa đơn, kiểm soát sự cố và thống kê lợi nhuận. Hệ thống chú trọng vào trải nghiệm thao tác thực tế, giao diện hiện đại đồng bộ và kiểm soát chặt chẽ tính toàn vẹn dữ liệu:
 
-> 🎨 **Giao diện Sơ đồ phòng & Hiệu ứng Chuyển động Mượt mà (Interactive UI & Micro-Animations)**  
-> Trực quan hóa toàn bộ tòa nhà thành lưới thẻ phòng tự động biến đổi màu sắc theo trạng thái thực tế (`DataTrigger`). Tích hợp hiệu ứng vật lý đàn hồi (`ScaleTransform`, `CubicEase`, `BackEase`) và đổ bóng chiều sâu (`DropShadowEffect`) khi rê chuột hoặc nhấp chọn.
+> 🎨 **Giao diện Trực quan, Hệ thống Badge Đồng bộ & Hiệu ứng Mượt mà (Interactive UI/UX)**  
+> Chuẩn hóa hệ thống thẻ phòng, chấm màu (`Ellipse`) và nhãn trạng thái (`Badge`) đồng nhất xuyên suốt từ Sơ đồ phòng đến các bảng quản lý `DataGrid`. Tích hợp hiệu ứng chuyển động đàn hồi (`ScaleTransform`, `CubicEase`, `BackEase`), đổ bóng (`DropShadowEffect`), thanh Header động hiển thị mô tả ngữ cảnh từng phân hệ và cơ chế chặn nạp trùng tab đang mở.
 
-> ⚡ **Bộ máy Tính tiền Lũy kế & Xuất Phiếu In PDF Sắc nét**  
-> Tự động kế thừa chỉ số điện nước kỳ trước, tính tiền phòng theo số ngày ở thực tế (pro-rata), gom công nợ cũ và kết xuất phiếu báo tiền trọ qua trình xem trước `FlowDocumentReader` để in hoặc lưu file PDF chỉ với 1 cú nhấp chuột.
+> ⚡ **Bộ máy Tính tiền Chuẩn xác, Cảnh báo Tức thì & Xuất PDF Sắc nét**  
+> Tự động kế thừa chỉ số điện nước kỳ trước, phát hiện và bôi đỏ cảnh báo lỗi chỉ số theo thời gian thực ngay trên lưới nhập liệu. Tính tiền phòng theo số ngày ở thực tế (pro-rata), tự động khóa thao tác thu/xóa khi hóa đơn đã phát sinh thanh toán, tính công nợ thực không trùng lặp khi trả phòng và xuất phiếu báo tiền trọ qua `FlowDocumentReader`.
 
-> 🧵 **Tổng hợp Tài chính Đa luồng (`async/await`) & Biểu đồ Đồ họa WPF**  
-> Màn hình Dashboard xử lý bất đồng bộ trên luồng nền (`Task.Run`), vẽ trực tiếp các thanh biểu đồ hiệu suất khai thác phòng và tỷ lệ thu hồi nợ mà không làm giật/đơ giao diện người dùng.
+> 🧵 **Dashboard Đa luồng (`async/await`), Cảnh báo Chủ động & Biểu đồ Co giãn**  
+> Xử lý tổng hợp tài chính bất đồng bộ trên luồng nền (`Task.Run`) có cơ chế chống tải trùng lặp. Nâng cấp biểu đồ hiệu suất dạng **ProgressBar co giãn linh hoạt (0–100%)** kết hợp 2 bảng cảnh báo hành động ngay tại trang chủ: **Hợp đồng sắp hết hạn** và **Sự cố chờ xử lý**.
 
 > 🛡️ **Cơ sở dữ liệu Độc lập (Zero-Config SQLite) & Sao lưu Nóng**  
-> Tự động khởi tạo cấu trúc bảng và nạp dữ liệu mẫu ngay lần chạy đầu tiên. Hỗ trợ xuất báo cáo doanh thu ra **Excel (`.csv` chuẩn UTF-8 BOM)** và sao lưu toàn bộ file CSDL `.db` trực tiếp trên phần mềm.
+> Tự động khởi tạo cấu trúc bảng và dữ liệu mẫu ngay lần chạy đầu tiên. Hỗ trợ xuất báo cáo doanh thu ra **Excel (`.csv` chuẩn UTF-8 BOM)** và sao lưu toàn bộ file CSDL `.db` trực tiếp ngay trên phần mềm.
 
 ---
 
@@ -47,12 +47,12 @@
 ```text
 ┌───────────────────┐     ┌───────────────────┐     ┌───────────────────┐
 │  1. SƠ ĐỒ PHÒNG   │ ──► │  2. HỢP ĐỒNG THUÊ │ ──► │ 3. CHỐT ĐIỆN NƯỚC │
-│  Chọn phòng trống │     │ Ký mới & Thu cọc  │     │ Kế thừa chỉ số cũ │
+│  Chọn phòng trống │     │ Ký mới & Thu cọc  │     │ Kế thừa & Validate│
 └───────────────────┘     └───────────────────┘     └─────────┬─────────┘
                                                               │
 ┌───────────────────┐     ┌───────────────────┐               ▼
 │ 6. DASHBOARD & DB │ ◄── │ 5. THU TIỀN & PDF │ ◄── ┌───────────────────┐
-│ Xuất Excel/Backup │     │ Trả góp / In phiếu│     │ 4. LẬP HÓA ĐƠN    │
+│ Cảnh báo & Backup │     │ Khóa nút / In PDF │     │ 4. LẬP HÓA ĐƠN    │
 └───────────────────┘     └───────────────────┘     │ Tính tiền tự động │
                                                     └───────────────────┘
 ```
@@ -62,39 +62,44 @@
 <a id="phan-he-chuc-nang"></a>
 ## 🧩 3. Chi Tiết Các Phân Hệ Chức Năng
 
-### Ⅰ. Không Gian & Lưu Trú (Space & Tenancy Management)
+### Ⅰ. Hệ Thống, Không Gian & Lưu Trú (Shell, Space & Tenancy)
 
-* **🗺️ Sơ đồ phòng trực quan (Core UI):**
-  * Hiển thị thẻ phòng thông minh với 4 mã màu trạng thái tự động: 🟢 **Phòng trống**, 🔵 **Đang thuê**, 🟠 **Sắp hết hạn** (cảnh báo khi hợp đồng còn $\le 15$ ngày) và 🔴 **Đang bảo trì**.
-  * Bộ lọc đa chiều theo Tầng, Trạng thái, Từ khóa tìm kiếm kèm bộ đếm số lượng theo thời gian thực.
-  * **Panel Thao tác nhanh:** Thực hiện ngay các nghiệp vụ *Cho thuê nhanh (1 năm)*, *Gia hạn nhanh (+6 tháng)*, *Quyết toán trả phòng* hoặc *Báo bảo trì / Mở lại phòng* ngay tại sơ đồ mà không cần chuyển tab.
-* **🚪 Quản lý Danh mục Phòng & Khách thuê:**
-  * Phân loại phòng (*Phòng đơn, Phòng có gác, Studio*), thiết lập diện tích và đơn giá niêm yết.
-  * Quản lý hồ sơ khách thuê (CCCD, SĐT, Quê quán) và kiểm tra ràng buộc toàn vẹn dữ liệu trước khi xóa.
-* **📄 Quản lý Vòng đời Hợp đồng:**
-  * Tự động điền giá phòng và tiền cọc gợi ý khi lập hợp đồng mới; quản lý số lượng người ở và số xe máy để làm cơ sở tính phí dịch vụ.
-  * **Thanh lý & Quyết toán cọc:** Tự động đối trừ tổng công nợ hóa đơn chưa thanh toán vào tiền đặt cọc và giải phóng phòng về trạng thái trống.
+- **🔐 Đăng nhập & Khung điều hướng thông minh (`LoginWindow`, `MainWindow`):**
+  - Tự động đặt con trỏ (`Focus`) vào ô Tài khoản khi mở ứng dụng; khi sai thông tin sẽ tự động xóa trống và đưa con trỏ về ô Mật khẩu kèm thông báo rõ ràng.
+  - Thanh Header tự động cập nhật **Tiêu đề**, **Mô tả hướng dẫn ngữ cảnh** cho từng phân hệ và **Ngày hiện tại**, đồng thời chặn tải lại ViewModel nếu người dùng bấm trùng mục đang chọn.
+- **🗺️ Sơ đồ phòng trực quan (Core UI):**
+  - Hiển thị lưới thẻ phòng với 4 mã màu đồng bộ cả chấm tròn (`Ellipse`) lẫn nhãn Badge: 🟢 **Phòng trống**, 🔵 **Đang thuê**, 🟠 **Sắp hết hạn** (còn $\le 15$ ngày) và 🔴 **Đang bảo trì**.
+  - **Tự động đồng bộ 100% với Hợp đồng thực tế:** Tự đưa phòng về trạng thái *Trống* nếu không còn hợp đồng hiệu lực (trừ phòng đang bảo trì) và tự cập nhật *Đang thuê / Sắp hết hạn*.
+  - Bộ lọc đa chiều theo Tầng, Trạng thái, Từ khóa tìm kiếm kèm bộ đếm theo thời gian thực và **Panel Thao tác nhanh** (*Cho thuê nhanh 1 năm, Gia hạn +6 tháng, Quyết toán trả phòng, Bảo trì / Mở lại phòng*).
+- **🚪 Quản lý Danh mục Phòng & Khách thuê:**
+  - **Phòng:** Hiển thị trực tiếp **tên khách đang ở** kèm Badge trạng thái trên `DataGrid`; hỗ trợ tìm kiếm, lọc theo trạng thái phòng và chọn trạng thái chuẩn hóa qua Dropdown.
+  - **Khách thuê:** Hiển thị trực tiếp **phòng đang thuê** (`Đang ở Pxxx` / `Chưa thuê`) bằng Badge màu; hỗ trợ lọc theo tình trạng lưu trú (*Tất cả / Đang thuê phòng / Chưa thuê - Đã trả*), bộ đếm số lượng hiển thị thực tế và kiểm tra định dạng đầu vào (`Regex`) cùng ràng buộc toàn vẹn trước khi xóa.
+- **📄 Quản lý Vòng đời Hợp đồng:**
+  - Tự động đồng bộ trạng thái phòng khi tải màn hình, ưu tiên sắp xếp **Hợp đồng đang hiệu lực lên đầu**, chỉ hiển thị các phòng thực sự trống (không có hợp đồng hiệu lực) khi lập mới.
+  - **Sinh mã hợp đồng tự động không trùng lặp** ngay cả khi từng xóa bản ghi cũ; tự điền giá thuê/tiền cọc theo phòng chọn và tự làm sạch khi bỏ chọn.
+  - **Thanh lý & Quyết toán hoàn cọc chính xác:** Tính tổng nợ hóa đơn thực tế (không cộng trùng khoản nợ cũ giữa các kỳ) để đối trừ tiền cọc và giải phóng phòng.
 
 ### Ⅱ. Tài Chính, Công Nợ & In Ấn (Billing & Invoicing Engine)
 
-* **⚡ Chốt Chỉ số Điện Nước & Dịch vụ phụ:**
-  * Tự động lấy **Chỉ số mới** của tháng trước gán làm **Chỉ số cũ** cho kỳ chốt hiện tại.
-  * Cho phép nhập nhanh trực tiếp trên lưới `DataGrid`, kiểm tra điều kiện $\text{Chỉ số mới} \ge \text{Chỉ số cũ}$ và bật cảnh báo nếu tiêu thụ vượt ngưỡng bất thường ($> 500\text{ kWh}$ điện hoặc $> 50\text{ m}^3$ nước).
-  * Thiết lập linh hoạt đơn giá Điện, Nước và 3 hình thức tính phí dịch vụ (*Wifi, Rác, Gửi xe*): tính theo phòng, theo đầu người hoặc theo số lượng xe.
-* **🧾 Phát hành Hóa đơn, Thu nợ & Xuất PDF:**
-  * **Lập hóa đơn hàng loạt:** Chỉ với 1 nút bấm, hệ thống quét toàn bộ hợp đồng đang hiệu lực để tổng hợp *Tiền phòng + Tiền điện + Tiền nước + Phí dịch vụ + Nợ cũ kỳ trước*.
-  * **Quản lý thu tiền linh hoạt:** Hỗ trợ khách đóng đủ 1 lần hoặc đóng trước một phần (ghi nhận công nợ còn lại), lưu vết lịch sử giao dịch (`ThanhToans`) và lọc nhanh các phòng đang nợ.
-  * **Xem trước & Xuất PDF:** Dựng bản in phiếu báo tiền trọ chuẩn chỉnh bằng `FlowDocument` kèm thanh công cụ xuất trực tiếp ra file **PDF**.
+- **⚡ Chốt Chỉ số Điện Nước & Dịch vụ phụ:**
+  - Tự động lấy **Chỉ số mới** kỳ trước làm **Chỉ số cũ** kỳ hiện tại (hỗ trợ dải năm đến `2028`), kèm thanh tìm kiếm nhanh theo phòng ngay trong kỳ chốt.
+  - **Cảnh báo lỗi tức thì (Real-time Validation):** Khi nhập số âm hoặc $\text{Chỉ số mới} < \text{Chỉ số cũ}$, ô tiêu thụ ngay lập tức đổi nền đỏ kèm nhãn `⚠️ Lỗi số!`; đồng thời cảnh báo mức tiêu thụ bất thường ($> 500\text{ kWh}$ điện hoặc $> 50\text{ m}^3$ nước).
+  - Thiết lập linh hoạt đơn giá Điện, Nước và 3 hình thức tính phí dịch vụ (*Wifi, Rác, Gửi xe*): theo phòng, theo đầu người hoặc theo số lượng xe.
+- **🧾 Phát hành Hóa đơn, Thu nợ & Xuất PDF:**
+  - **Lập hóa đơn hàng loạt:** Quét toàn bộ hợp đồng đang hiệu lực để tổng hợp *Tiền phòng + Tiền điện + Tiền nước + Phí dịch vụ + Nợ cũ kỳ trước*.
+  - **Tìm kiếm, Lọc nợ & Bảo vệ thao tác:** Hỗ trợ lọc theo trạng thái nợ, tìm kiếm theo từ khóa, hiển thị bộ đếm hóa đơn thực tế; **tự động khóa nút Thu tiền** và hiện trạng thái *Đã thanh toán đủ* khi hoàn tất, đồng thời chỉ cho phép xóa hóa đơn chưa phát sinh giao dịch đóng tiền.
+  - **Quản lý thu tiền & Xuất PDF:** Ghi nhận thu đủ hoặc đóng một phần kèm lịch sử giao dịch (`ThanhToans`); dựng bản in chuẩn chỉnh bằng `FlowDocument` và xuất trực tiếp ra file **PDF**.
 
 ### Ⅲ. Kỹ Thuật, Thống Kê & Quản Trị (Maintenance & Analytics)
 
-* **🛠️ Quản lý Sự cố & Bảo trì:**
-  * Ghi nhận hư hỏng theo phòng, theo dõi tiến độ (*Mới tiếp nhận ➔ Đang sửa chữa ➔ Đã hoàn thành*) và tổng hợp chi phí sửa chữa.
-  * Tự động đồng bộ trạng thái phòng sang *Đang bảo trì* khi có sự cố và tự động khôi phục trạng thái phòng khi hoàn tất sửa chữa.
-* **📊 Dashboard Đa luồng, Xuất Excel & Sao lưu CSDL:**
-  * Tính toán bất đồng bộ (`async/await`) các chỉ số: Doanh thu dự kiến, Thực thu, Công nợ tồn đọng, Chi phí bảo trì và Lợi nhuận ròng.
-  * Biểu đồ thanh đồ họa WPF trực quan hóa tỷ lệ lấp đầy phòng và hiệu suất thu tiền.
-  * Xuất bảng kê doanh thu ra file **Excel (`.csv`)** hiển thị chuẩn tiếng Việt và sao lưu nóng file **`QuanLyNhaTro.db`** ra máy tính.
+- **🛠️ Quản lý Sự cố & Bảo trì:**
+  - Sắp xếp tự động **ưu tiên các sự cố chưa hoàn thành lên đầu**, bổ sung ô tìm kiếm nhanh, thống kê số sự cố đang xử lý / đã hoàn thành và tổng chi phí sửa chữa.
+  - Tự động đồng bộ trạng thái checkbox *Chuyển phòng sang bảo trì* theo trạng thái thực tế của phòng, khóa nút *Hoàn tất* khi sự cố đã xong và tự khôi phục trạng thái phòng khi hoàn tất sửa chữa.
+- **📊 Dashboard Đa luồng, Cảnh báo Hành động, Xuất Excel & Sao lưu CSDL:**
+  - Tổng hợp bất đồng bộ (`async/await`) các chỉ số: Quy mô phòng, Doanh thu dự kiến, Thực thu, Công nợ tồn đọng, Chi phí bảo trì và Lợi nhuận ròng (có chống tải chồng chéo).
+  - **Biểu đồ ProgressBar co giãn linh hoạt (0–100%)** hiển thị tỷ lệ lấp đầy phòng, tỷ lệ thực thu và tỷ lệ công nợ.
+  - **Bảng cảnh báo trực tiếp trên Dashboard:** Liệt kê danh sách **Hợp đồng sắp hết hạn** (kèm SĐT khách và số ngày còn lại) và **Sự cố đang chờ xử lý** để chủ trọ hành động ngay.
+  - Xuất bảng kê doanh thu ra file **Excel (`.csv` UTF-8 BOM)** hiển thị chuẩn tiếng Việt và sao lưu nóng file **`QuanLyNhaTro.db`** ra máy tính.
 
 ---
 
@@ -112,8 +117,9 @@ Hệ thống áp dụng 4 công thức chuẩn hóa tự động hoàn toàn tro
 3. **Tổng cộng Hóa đơn phải thu:**
    $$\text{Tổng phải thu} = \text{Tiền phòng} + (\Delta \text{Điện} \times \text{Giá điện}) + (\Delta \text{Nước} \times \text{Giá nước}) + \text{Tiền dịch vụ} + \text{Nợ cũ}$$
 
-4. **Quyết toán tiền hoàn cọc khi thanh lý hợp đồng:**
-   $$\text{Tiền hoàn cọc} = \text{Tiền đặt cọc} - \sum \text{Công nợ hóa đơn chưa đóng}$$
+4. **Quyết toán công nợ thực & tiền hoàn cọc khi trả phòng (tránh cộng trùng nợ cũ qua nhiều kỳ):**
+   $$\text{Tổng nợ thực tế} = \max\left(0,\; \sum \big[(\text{Tổng cộng} - \text{Nợ cũ}) - \text{Số tiền đã đóng}\big]\right)$$
+   $$\text{Tiền hoàn cọc} = \text{Tiền đặt cọc} - \text{Tổng nợ thực tế}$$
 
 ---
 
@@ -124,10 +130,10 @@ Hệ thống áp dụng 4 công thức chuẩn hóa tự động hoàn toàn tro
 
 | Thành phần | Công nghệ / Thư viện triển khai |
 | :--- | :--- |
-| **Nền tảng phát triển** | **.NET 10.0** (Windows Presentation Foundation - WPF) |
-| **Kiến trúc & Dependency Injection** | **MVVM** (`CommunityToolkit.Mvvm`), `Microsoft.Extensions.DependencyInjection` |
-| **Cơ sở dữ liệu & ORM** | **SQLite** & **Entity Framework Core 10** (`Code-First`, `Auto-Migration & Seeding`) |
-| **Kỹ thuật Giao diện & Đồ họa** | `DataTemplate`, `ControlTemplate`, `DataTrigger`, `ScaleTransform`, `CubicEase`, `BackEase`, `DropShadowEffect` |
+| **Nền tảng phát triển** | **.NET 10.0** (`net10.0-windows` - WPF Desktop) |
+| **Kiến trúc & Dependency Injection** | **MVVM** (`CommunityToolkit.Mvvm 8.4.2`), `Microsoft.Extensions.DependencyInjection 10.0.13` |
+| **Cơ sở dữ liệu & ORM** | **SQLite** & **Entity Framework Core 10** (`Microsoft.EntityFrameworkCore.Sqlite 10.0.13`, `Code-First`) |
+| **Kỹ thuật Giao diện & Đồ họa** | `DataTemplate`, `ControlTemplate`, `DataTrigger`, `ScaleTransform`, `CubicEase`, `BackEase`, `DropShadowEffect`, Dynamic Status Badges & Responsive ProgressBars |
 | **Xử lý Bất đồng bộ** | Đa luồng với `async / await`, `Task.Run`, `Dispatcher.Invoke` |
 | **Tài liệu & Báo cáo** | `FlowDocumentReader` & `PrintDialog` (Xuất PDF), `UTF8Encoding` CSV (Xuất Excel) |
 | **Bảo mật** | Băm mật khẩu một chiều chuẩn **SHA-256** (`PasswordHelper`) |
@@ -138,43 +144,43 @@ Hệ thống áp dụng 4 công thức chuẩn hóa tự động hoàn toàn tro
 QuanLyNhaTro/
 ├── README.md                             # Tài liệu tổng quan dự án
 └── src/
-    ├── QuanLyNhaTro.sln                  # Solution quản lý dự án (.NET 10)
+    ├── DoAn.slnx                         # Solution quản lý dự án (.NET 10)
     └── DoAn/                             # Project WPF chính
         ├── Configurations/               # Cấu hình hệ thống mở rộng
         ├── Converters/                   # Bộ chuyển đổi dữ liệu hiển thị XAML (ValueConverters)
         ├── Data/
         │   ├── AppDbContext.cs           # Kết nối EF Core SQLite & Khởi tạo cấu trúc bảng
-        │   └── DbSeeder.cs               # Tự động nạp dữ liệu mẫu Nhà Trọ 8386 Bình Định
+        │   └── DbSeeder.cs               # Tự động nạp dữ liệu mẫu Nhà Trọ Bình An
         ├── Helpers/
         │   └── PasswordHelper.cs         # Thuật toán mã hóa băm mật khẩu chuẩn SHA-256
         ├── Models/
-        │   └── Entities.cs               # Định nghĩa 10 thực thể CSDL (Phong, HopDong, HoaDon...)
+        │   └── Entities.cs               # Định nghĩa các thực thể CSDL (Phong, HopDong, HoaDon...)
         ├── Repositories/                 # Tầng giao tiếp truy xuất dữ liệu
         ├── Services/
         │   └── AuthService.cs            # Quản lý xác thực và phiên đăng nhập người dùng
         ├── ViewModels/                   # Tầng xử lý logic nghiệp vụ chuẩn MVVM (9 ViewModels)
-        │   ├── MainViewModel.cs          # Điều hướng màn hình trung tâm & trạng thái phiên làm việc
-        │   ├── DashboardViewModel.cs     # Thống kê đa luồng, xuất báo cáo Excel & sao lưu CSDL
-        │   ├── SoDoPhongViewModel.cs     # Logic sơ đồ phòng trực quan, bộ lọc & thao tác nhanh
-        │   ├── PhongViewModel.cs         # Nghiệp vụ thêm, sửa, xóa, tìm kiếm phòng & loại phòng
-        │   ├── KhachThueViewModel.cs     # Quản lý hồ sơ khách thuê & kiểm tra ràng buộc dữ liệu
-        │   ├── HopDongViewModel.cs       # Quản lý ký hợp đồng mới, gia hạn & thanh lý hoàn cọc
-        │   ├── DienNuocViewModel.cs      # Chốt chỉ số điện nước kế thừa & cấu hình đơn giá dịch vụ
-        │   ├── HoaDonViewModel.cs        # Tính hóa đơn hàng loạt, thu tiền công nợ & tạo bản in PDF
-        │   └── SuCoViewModel.cs          # Quản lý tiến độ xử lý sự cố & đồng bộ trạng thái bảo trì
+        │   ├── MainViewModel.cs          # Điều hướng trung tâm, Header ngữ cảnh & chặn nạp trùng tab
+        │   ├── DashboardViewModel.cs     # Thống kê đa luồng, cảnh báo HĐ/Sự cố, xuất Excel & backup DB
+        │   ├── SoDoPhongViewModel.cs     # Sơ đồ phòng, đồng bộ trạng thái HĐ, màu Badge & trả phòng chuẩn nợ
+        │   ├── PhongViewModel.cs         # Quản lý phòng, hiển thị khách đang ở, lọc trạng thái & Badge màu
+        │   ├── KhachThueViewModel.cs     # Hồ sơ khách thuê, Badge phòng đang ở, bộ lọc & validate dữ liệu
+        │   ├── HopDongViewModel.cs       # Hợp đồng, ưu tiên HĐ hiệu lực, sinh mã chống trùng & hoàn cọc
+        │   ├── DienNuocViewModel.cs      # Chốt điện nước kế thừa, cảnh báo lỗi số tức thì & tìm kiếm kỳ
+        │   ├── HoaDonViewModel.cs        # Hóa đơn hàng loạt, tìm kiếm, khóa nút đã thu & xuất bản in PDF
+        │   └── SuCoViewModel.cs          # Quản lý sự cố, ưu tiên việc chưa xong & đồng bộ trạng thái bảo trì
         ├── Views/                        # Tầng giao diện người dùng XAML & Hiệu ứng chuyển động
-        │   ├── LoginWindow.xaml          # Màn hình đăng nhập hệ thống
-        │   ├── DashboardView.xaml        # Giao diện bảng điều khiển tổng quan & biểu đồ hiệu suất
-        │   ├── SoDoPhongView.xaml        # Giao diện lưới thẻ phòng đổi màu tự động & hiệu ứng nổi 3D
-        │   ├── PhongView.xaml            # Giao diện quản lý danh mục phòng trọ
-        │   ├── KhachThueView.xaml        # Giao diện quản lý hồ sơ khách thuê
-        │   ├── HopDongView.xaml          # Giao diện quản lý vòng đời hợp đồng thuê
-        │   ├── DienNuocView.xaml         # Giao diện nhập chỉ số điện nước & bảng giá dịch vụ
-        │   ├── HoaDonView.xaml           # Giao diện phát hành hóa đơn, lọc nợ & ghi nhận thanh toán
+        │   ├── LoginWindow.xaml          # Màn hình đăng nhập tối ưu UX Focus & thông báo lỗi
+        │   ├── DashboardView.xaml        # Bảng điều khiển tổng quan, ProgressBar co giãn & bảng cảnh báo
+        │   ├── SoDoPhongView.xaml        # Lưới thẻ phòng đổi màu tự động, chấm màu & hiệu ứng nổi 3D
+        │   ├── PhongView.xaml            # Danh mục phòng kèm cột khách thuê & Badge trạng thái
+        │   ├── KhachThueView.xaml        # Danh mục khách thuê kèm bộ lọc & trạng thái phòng đang ở
+        │   ├── HopDongView.xaml          # Quản lý vòng đời hợp đồng thuê phòng
+        │   ├── DienNuocView.xaml         # Chốt điện nước có highlight lỗi nhập liệu & cấu hình giá dịch vụ
+        │   ├── HoaDonView.xaml           # Phát hành hóa đơn, tìm kiếm, lọc công nợ & ghi nhận thanh toán
         │   ├── PreviewHoaDonWindow.xaml  # Cửa sổ xem trước phiếu báo tiền trọ & xuất file PDF
-        │   └── SuCoView.xaml             # Giao diện tiếp nhận & cập nhật trạng thái sửa chữa sự cố
+        │   └── SuCoView.xaml             # Tiếp nhận, tìm kiếm & cập nhật tiến độ xử lý sự cố
         ├── App.xaml / App.xaml.cs        # Khai báo DI Container & Global Animation Styles
-        └── MainWindow.xaml               # Khung điều hướng chính (Sidebar + Header + ContentControl)
+        └── MainWindow.xaml               # Khung điều hướng chính (Sidebar + Header ngữ cảnh + ContentControl)
 ```
 
 ---
@@ -183,19 +189,19 @@ QuanLyNhaTro/
 ## 🚀 6. Hướng Dẫn Khởi Chạy Nhanh & Đăng Nhập
 
 ### 1. Cài đặt và Khởi chạy
-* **Yêu cầu:** Windows 10/11, **Visual Studio 2022 / 2026** (workload *.NET Desktop Development*), **.NET 10.0 SDK**.
-* **Thao tác trên Terminal:**
+- **Yêu cầu:** Windows 10/11, **Visual Studio 2022 / 2026** (workload *.NET Desktop Development*), **.NET 10.0 SDK**.
+- **Thao tác trên Terminal:**
   ```bash
   git clone [https://github.com/quyphandinh25-glitch/QuanLyNhaTro.git](https://github.com/quyphandinh25-glitch/QuanLyNhaTro.git)
   cd QuanLyNhaTro
-  start src/QuanLyNhaTro.sln
+  start src/DoAn.slnx
   ```
-* Trong Visual Studio, nhấn **`Ctrl + Shift + B`** để biên dịch, sau đó nhấn **`F5`** để chạy ngay lập tức (File CSDL `QuanLyNhaTro.db` sẽ tự động được sinh ra trong thư mục `bin/Debug/...`).
+- Trong Visual Studio, nhấn **`Ctrl + Shift + B`** để biên dịch, sau đó nhấn **`F5`** để chạy ngay lập tức (File CSDL `QuanLyNhaTro.db` sẽ tự động được sinh ra trong thư mục `bin/Debug/...`).
 
 ### 2. Thông tin Đăng nhập Mặc định
 Hệ thống khởi tạo sẵn tài khoản Quản trị viên với toàn quyền sử dụng:
-* **Tài khoản:** `admin`
-* **Mật khẩu:** `123456` *(hoặc `admin123`)*
+- **Tài khoản:** `admin`
+- **Mật khẩu:** `123456` *(hoặc `admin123`)*
 
 ---
 
